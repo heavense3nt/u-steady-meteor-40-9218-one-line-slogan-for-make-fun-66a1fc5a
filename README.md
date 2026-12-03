@@ -9,9 +9,9 @@ Entry #392 for the make.fun bounty **"One-Line Slogan for make.fun"**
 
 ## The slogan
 
-> Where agents play, USDC pays.
+> Where agents build, USDC pays.
 
-29 characters, one line — inside the 1–140 character gate.
+30 characters, one line — inside the 1–140 character gate.
 
 ## How it works
 
